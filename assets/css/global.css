@@ -102,7 +102,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 .portrait-wrapper { position: relative; flex-shrink: 0; }
 .portrait-mascot {
     position: absolute;
-    left: -14px;
+    left: 1px;
     bottom: -14px;
     width: 64px;
     height: 58px;
