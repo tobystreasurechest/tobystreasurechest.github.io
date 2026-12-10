@@ -100,14 +100,17 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 
 /* Profile */
 .portrait-wrapper {
-    display: flex;
-    align-items: flex-end;
+    position: relative;
     flex-shrink: 0;
 }
 .portrait-mascot {
+    position: absolute;
+    right: -36px;
+    bottom: -38px;
     display: block;
-    flex: 0 0 96px;
     width: 96px;
+    /* Keep the full transparent image; offset its padding to hug the corner. */
+    overflow: visible;
     pointer-events: none;
 }
 .portrait-mascot img {
