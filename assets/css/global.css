@@ -99,24 +99,21 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 }
 
 /* Profile */
-.portrait-wrapper { position: relative; flex-shrink: 0; }
+.portrait-wrapper {
+    display: flex;
+    align-items: flex-end;
+    flex-shrink: 0;
+}
 .portrait-mascot {
-    position: absolute;
-    right: -14px;
-    bottom: -14px;
-    width: 64px;
-    height: 58px;
-    overflow: visible;
+    display: block;
+    flex: 0 0 96px;
+    width: 96px;
     pointer-events: none;
 }
 .portrait-mascot img {
-    position: absolute;
-    width: 112px;
-    height: 112px;
-    max-width: none;
-    left: 50%;
-    transform: translateX(-50%);
-    top: -30px;
+    display: block;
+    width: 100%;
+    height: auto;
 }
 .portrait-img {
     width: 174px;
