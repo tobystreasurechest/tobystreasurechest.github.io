@@ -102,11 +102,11 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 .portrait-wrapper { position: relative; flex-shrink: 0; }
 .portrait-mascot {
     position: absolute;
-    right: 1px;
+    right: -14px;
     bottom: -14px;
     width: 64px;
     height: 58px;
-    overflow: hidden;
+    overflow: visible;
     pointer-events: none;
 }
 .portrait-mascot img {
@@ -114,7 +114,8 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
     width: 112px;
     height: 112px;
     max-width: none;
-    left: 1px;
+    left: 50%;
+    transform: translateX(-50%);
     top: -30px;
 }
 .portrait-img {
