@@ -27,13 +27,13 @@ short_bio: >-
     I received my B.Eng degree in Software Engineering and Business Administration in South China University of Technology in 2025.
   </p>
   <p>
-    My research interests lie in visual content generation and color understanding, with a focus on aligning AI models with human perception and creative intent in these domains.
+    My research interests lie in visual content generation and aesthetics, with a focus on aligning AI models with human perception and creative intent in these domains.
   </p>
 
 interests:
   - Multimodal Generation
-  - Human–AI Alignment
-  - Agentic AI
+  - Aesthetics Evaluation
+  - Visualization
 
 portrait_url: /assets/images/portrait.jpg
 # portrait_caption: >-
