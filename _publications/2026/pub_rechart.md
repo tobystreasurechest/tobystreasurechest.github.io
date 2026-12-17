@@ -1,6 +1,6 @@
 ---
 title:          "REChart: Reasoning-Efficient Chart Editing with Large Reasoning Models"
-date:           2027-01-01 12:00:00 +0800
+date:           2026-12-17 12:00:00 +0800
 selected:       true
 pub:            "International Conference on Learning Representations (ICLR 2027)"
 
