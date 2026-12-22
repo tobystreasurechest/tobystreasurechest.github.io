@@ -118,12 +118,18 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
     width: 100%;
     height: auto;
 }
+.portrait-frame {
+    display: block;
+    overflow: hidden;
+    border-radius: 3px;
+}
 .portrait-img {
     width: 174px;
     height: 190px;
     object-fit: cover;
     object-position: left center;
-    border-radius: 3px;
+    transform: scale(1.22);
+    transform-origin: 35% 80%;
     display: block;
 }
 .profile-name { color: var(--ink); }

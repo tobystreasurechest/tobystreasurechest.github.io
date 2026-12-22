@@ -8,13 +8,15 @@
                     <!-- Portrait -->
                     {% if site.data.profile.portrait_url %}
                     <div class="portrait-wrapper mr-4 mb-3">
-                        <img
-                            src="{{ site.data.profile.portrait_url | relative_url }}"
-                            class="portrait-img"
-                            alt="{{ site.data.profile.primary_name }}"
-                            data-toggle="tooltip"
-                            data-placement="top"
-                            title="{{ site.data.profile.portrait_caption }}">
+                        <span class="portrait-frame">
+                            <img
+                                src="{{ site.data.profile.portrait_url | relative_url }}"
+                                class="portrait-img"
+                                alt="{{ site.data.profile.primary_name }}"
+                                data-toggle="tooltip"
+                                data-placement="top"
+                                title="{{ site.data.profile.portrait_caption }}">
+                        </span>
                         <span class="portrait-mascot" aria-hidden="true">
                             <img src="{{ '/assets/images/navbar-mascot.png' | relative_url }}" alt="" width="112" height="112">
                         </span>
